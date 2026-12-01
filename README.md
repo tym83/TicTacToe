@@ -21,3 +21,7 @@ Ends the game when someone wins or there is a draw.
 You need to output the final result at the end of the game.
 
 Good luck!
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
